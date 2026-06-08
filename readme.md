@@ -2,6 +2,12 @@
 
 This repository contains the hardware CAD files, Arduino firmware, and PC alert software for an automated color-based joint/splice detection system. It is designed to monitor a fast-moving spool of paper (e.g., in continuous-feed machinery or printing presses) and trigger an immediate alert when a foreign color (a joint or splice) passes the sensor.
 
+## Why is this required? (The Problem Statement)
+
+In digital printing applications (such as roll-form label printing), paper spools are rarely perfectly continuous. Often, multiple separate sheets or partial rolls are spliced together using tape to form a full spool. This taped joint slightly increases the thickness and rigidity of the material.
+
+If this thicker, taped section passes under a high-precision printhead, it can cause severe mechanical damage or catastrophic head strikes. This detector serves as an early-warning system. When a joint is detected, the alarm triggers, giving the machine operator enough time to safely lift the printhead, let the spool roll until the taped section has passed, and resume printing without risking expensive equipment damage.
+
 ## Features
 
 * **Fast Response:** Optimized TCS3200 color sensing logic capable of detecting rapid changes.
